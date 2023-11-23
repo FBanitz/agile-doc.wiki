@@ -17,3 +17,4 @@
 - [ ] Dependencies apprehension 
    - [ ] Eventual formation on new dependencies
 - [ ] What tools are we using ?
+- [ ] I there a CI-CD pipeline
