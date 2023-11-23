@@ -16,4 +16,4 @@
    - [ ] Eventual formation on new architecture
 - [ ] Dependencies apprehension 
    - [ ] Eventual formation on new dependencies
-- [ ] What tools 
+- [ ] What tools are we using ?
